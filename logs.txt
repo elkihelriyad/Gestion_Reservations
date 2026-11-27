@@ -1,0 +1,207 @@
+2026-11-27 12:48:56 | serveur | DEMARRAGE | succès : port 5000
+2026-11-27 12:49:02 | riyad@ensa.ma | AUTHENTIFIER | échec : Email ou mot de passe incorrect
+2026-11-27 12:49:02 | anonyme | DECONNEXION | succès
+2026-11-27 12:49:02 | inconnu@ensa.ma | AUTHENTIFIER | échec : Email ou mot de passe incorrect
+2026-11-27 12:49:02 | anonyme | DECONNEXION | succès
+2026-11-27 12:49:02 | riyad@ensa.ma | AUTHENTIFIER | succès : Bienvenue Riyad Elkihel
+2026-11-27 12:49:02 | riyad@ensa.ma | DECONNEXION | succès
+2026-11-27 12:49:02 | admin@ensa.ma | AUTHENTIFIER | succès : Bienvenue Administrateur
+2026-11-27 12:49:02 | admin@ensa.ma | DECONNEXION | succès
+2026-11-27 12:49:02 | riyad@ensa.ma | AUTHENTIFIER | succès : Bienvenue Riyad Elkihel
+2026-11-27 12:49:02 | riyad@ensa.ma | LISTER_SALLES | succès : 6 salle(s)
+2026-11-27 12:49:02 | riyad@ensa.ma | AJOUTER_RESERVATION | succès : Réservation ajoutée
+2026-11-27 12:49:02 | riyad@ensa.ma | LISTER_RESERVATIONS | succès : 5 réservation(s)
+2026-11-27 12:49:02 | riyad@ensa.ma | MODIFIER_RESERVATION | succès : Réservation modifiée
+2026-11-27 12:49:02 | riyad@ensa.ma | LISTER_RESERVATIONS | succès : 5 réservation(s)
+2026-11-27 12:49:02 | riyad@ensa.ma | AJOUTER_RESERVATION | échec : L'heure de fin doit être après l'heure de début
+2026-11-27 12:49:02 | sara@ensa.ma | AUTHENTIFIER | succès : Bienvenue Sara Bennani
+2026-11-27 12:49:02 | sara@ensa.ma | SUPPRIMER_RESERVATION | échec : Vous ne pouvez agir que sur vos propres réservations
+2026-11-27 12:49:02 | sara@ensa.ma | DECONNEXION | succès
+2026-11-27 12:49:02 | riyad@ensa.ma | ANNULER_RESERVATION | succès : Réservation annulée
+2026-11-27 12:49:02 | riyad@ensa.ma | LISTER_RESERVATIONS | succès : 5 réservation(s)
+2026-11-27 12:49:02 | riyad@ensa.ma | SUPPRIMER_RESERVATION | succès : Réservation supprimée
+2026-11-27 12:49:02 | riyad@ensa.ma | LISTER_RESERVATIONS | succès : 4 réservation(s)
+2026-11-27 12:49:02 | riyad@ensa.ma | DECONNEXION | succès
+2026-11-27 12:49:02 | riyad@ensa.ma | AUTHENTIFIER | succès : Bienvenue Riyad Elkihel
+2026-11-27 12:49:02 | riyad@ensa.ma | AJOUTER_SALLE | échec : Opération réservée à l'administrateur
+2026-11-27 12:49:02 | riyad@ensa.ma | DECONNEXION | succès
+2026-11-27 12:49:02 | admin@ensa.ma | AUTHENTIFIER | succès : Bienvenue Administrateur
+2026-11-27 12:49:02 | admin@ensa.ma | AJOUTER_SALLE | succès : Salle ajoutée
+2026-11-27 12:49:02 | admin@ensa.ma | MODIFIER_SALLE | succès : Salle modifiée
+2026-11-27 12:49:02 | admin@ensa.ma | SUPPRIMER_SALLE | succès : Salle supprimée
+2026-11-27 12:49:02 | admin@ensa.ma | LISTER_SALLES | succès : 6 salle(s)
+2026-11-27 12:49:02 | admin@ensa.ma | SUPPRIMER_SALLE | échec : Impossible de supprimer : des réservations utilisent cette salle
+2026-11-27 12:49:02 | admin@ensa.ma | DECONNEXION | succès
+2026-11-27 12:49:02 | sara@ensa.ma | AUTHENTIFIER | succès : Bienvenue Sara Bennani
+2026-11-27 12:49:02 | admin@ensa.ma | AUTHENTIFIER | succès : Bienvenue Administrateur
+2026-11-27 12:49:02 | riyad@ensa.ma | AUTHENTIFIER | succès : Bienvenue Riyad Elkihel
+2026-11-27 12:49:02 | sara@ensa.ma | LISTER_SALLES | succès : 6 salle(s)
+2026-11-27 12:49:02 | riyad@ensa.ma | LISTER_SALLES | succès : 6 salle(s)
+2026-11-27 12:49:02 | admin@ensa.ma | LISTER_SALLES | succès : 6 salle(s)
+2026-11-27 12:49:02 | sara@ensa.ma | LISTER_RESERVATIONS | succès : 4 réservation(s)
+2026-11-27 12:49:02 | riyad@ensa.ma | LISTER_RESERVATIONS | succès : 4 réservation(s)
+2026-11-27 12:49:02 | admin@ensa.ma | LISTER_RESERVATIONS | succès : 4 réservation(s)
+2026-11-27 12:49:02 | sara@ensa.ma | LISTER_SALLES | succès : 6 salle(s)
+2026-11-27 12:49:02 | riyad@ensa.ma | LISTER_SALLES | succès : 6 salle(s)
+2026-11-27 12:49:02 | admin@ensa.ma | LISTER_SALLES | succès : 6 salle(s)
+2026-11-27 12:49:02 | sara@ensa.ma | LISTER_RESERVATIONS | succès : 4 réservation(s)
+2026-11-27 12:49:02 | riyad@ensa.ma | LISTER_RESERVATIONS | succès : 4 réservation(s)
+2026-11-27 12:49:02 | admin@ensa.ma | LISTER_RESERVATIONS | succès : 4 réservation(s)
+2026-11-27 12:49:02 | sara@ensa.ma | LISTER_SALLES | succès : 6 salle(s)
+2026-11-27 12:49:02 | riyad@ensa.ma | LISTER_SALLES | succès : 6 salle(s)
+2026-11-27 12:49:02 | admin@ensa.ma | LISTER_SALLES | succès : 6 salle(s)
+2026-11-27 12:49:02 | riyad@ensa.ma | LISTER_RESERVATIONS | succès : 4 réservation(s)
+2026-11-27 12:49:02 | admin@ensa.ma | LISTER_RESERVATIONS | succès : 4 réservation(s)
+2026-11-27 12:49:02 | sara@ensa.ma | LISTER_RESERVATIONS | succès : 4 réservation(s)
+2026-11-27 12:49:02 | riyad@ensa.ma | LISTER_SALLES | succès : 6 salle(s)
+2026-11-27 12:49:02 | admin@ensa.ma | LISTER_SALLES | succès : 6 salle(s)
+2026-11-27 12:49:02 | sara@ensa.ma | LISTER_SALLES | succès : 6 salle(s)
+2026-11-27 12:49:02 | riyad@ensa.ma | LISTER_RESERVATIONS | succès : 4 réservation(s)
+2026-11-27 12:49:02 | admin@ensa.ma | LISTER_RESERVATIONS | succès : 4 réservation(s)
+2026-11-27 12:49:02 | sara@ensa.ma | LISTER_RESERVATIONS | succès : 4 réservation(s)
+2026-11-27 12:49:02 | riyad@ensa.ma | LISTER_SALLES | succès : 6 salle(s)
+2026-11-27 12:49:02 | admin@ensa.ma | LISTER_SALLES | succès : 6 salle(s)
+2026-11-27 12:49:02 | sara@ensa.ma | LISTER_SALLES | succès : 6 salle(s)
+2026-11-27 12:49:02 | admin@ensa.ma | LISTER_RESERVATIONS | succès : 4 réservation(s)
+2026-11-27 12:49:02 | riyad@ensa.ma | LISTER_RESERVATIONS | succès : 4 réservation(s)
+2026-11-27 12:49:02 | sara@ensa.ma | LISTER_RESERVATIONS | succès : 4 réservation(s)
+2026-11-27 12:49:02 | riyad@ensa.ma | LISTER_SALLES | succès : 6 salle(s)
+2026-11-27 12:49:02 | admin@ensa.ma | LISTER_SALLES | succès : 6 salle(s)
+2026-11-27 12:49:02 | sara@ensa.ma | LISTER_SALLES | succès : 6 salle(s)
+2026-11-27 12:49:02 | admin@ensa.ma | LISTER_RESERVATIONS | succès : 4 réservation(s)
+2026-11-27 12:49:02 | riyad@ensa.ma | LISTER_RESERVATIONS | succès : 4 réservation(s)
+2026-11-27 12:49:02 | sara@ensa.ma | LISTER_RESERVATIONS | succès : 4 réservation(s)
+2026-11-27 12:49:02 | admin@ensa.ma | LISTER_SALLES | succès : 6 salle(s)
+2026-11-27 12:49:02 | riyad@ensa.ma | LISTER_SALLES | succès : 6 salle(s)
+2026-11-27 12:49:02 | sara@ensa.ma | LISTER_SALLES | succès : 6 salle(s)
+2026-11-27 12:49:02 | admin@ensa.ma | LISTER_RESERVATIONS | succès : 4 réservation(s)
+2026-11-27 12:49:02 | riyad@ensa.ma | LISTER_RESERVATIONS | succès : 4 réservation(s)
+2026-11-27 12:49:02 | sara@ensa.ma | LISTER_RESERVATIONS | succès : 4 réservation(s)
+2026-11-27 12:49:02 | admin@ensa.ma | LISTER_SALLES | succès : 6 salle(s)
+2026-11-27 12:49:02 | riyad@ensa.ma | LISTER_SALLES | succès : 6 salle(s)
+2026-11-27 12:49:02 | sara@ensa.ma | LISTER_SALLES | succès : 6 salle(s)
+2026-11-27 12:49:02 | admin@ensa.ma | LISTER_RESERVATIONS | succès : 4 réservation(s)
+2026-11-27 12:49:02 | riyad@ensa.ma | LISTER_RESERVATIONS | succès : 4 réservation(s)
+2026-11-27 12:49:02 | sara@ensa.ma | LISTER_RESERVATIONS | succès : 4 réservation(s)
+2026-11-27 12:49:02 | riyad@ensa.ma | LISTER_SALLES | succès : 6 salle(s)
+2026-11-27 12:49:02 | admin@ensa.ma | LISTER_SALLES | succès : 6 salle(s)
+2026-11-27 12:49:02 | sara@ensa.ma | LISTER_SALLES | succès : 6 salle(s)
+2026-11-27 12:49:02 | admin@ensa.ma | LISTER_RESERVATIONS | succès : 4 réservation(s)
+2026-11-27 12:49:02 | riyad@ensa.ma | LISTER_RESERVATIONS | succès : 4 réservation(s)
+2026-11-27 12:49:02 | sara@ensa.ma | LISTER_RESERVATIONS | succès : 4 réservation(s)
+2026-11-27 12:49:02 | admin@ensa.ma | LISTER_SALLES | succès : 6 salle(s)
+2026-11-27 12:49:02 | riyad@ensa.ma | LISTER_SALLES | succès : 6 salle(s)
+2026-11-27 12:49:02 | sara@ensa.ma | LISTER_SALLES | succès : 6 salle(s)
+2026-11-27 12:49:02 | admin@ensa.ma | LISTER_RESERVATIONS | succès : 4 réservation(s)
+2026-11-27 12:49:02 | riyad@ensa.ma | LISTER_RESERVATIONS | succès : 4 réservation(s)
+2026-11-27 12:49:02 | sara@ensa.ma | LISTER_RESERVATIONS | succès : 4 réservation(s)
+2026-11-27 12:49:02 | admin@ensa.ma | LISTER_SALLES | succès : 6 salle(s)
+2026-11-27 12:49:02 | riyad@ensa.ma | LISTER_SALLES | succès : 6 salle(s)
+2026-11-27 12:49:02 | sara@ensa.ma | LISTER_SALLES | succès : 6 salle(s)
+2026-11-27 12:49:02 | admin@ensa.ma | LISTER_RESERVATIONS | succès : 4 réservation(s)
+2026-11-27 12:49:02 | riyad@ensa.ma | LISTER_RESERVATIONS | succès : 4 réservation(s)
+2026-11-27 12:49:02 | sara@ensa.ma | LISTER_RESERVATIONS | succès : 4 réservation(s)
+2026-11-27 12:49:02 | admin@ensa.ma | LISTER_SALLES | succès : 6 salle(s)
+2026-11-27 12:49:02 | riyad@ensa.ma | LISTER_SALLES | succès : 6 salle(s)
+2026-11-27 12:49:02 | sara@ensa.ma | LISTER_SALLES | succès : 6 salle(s)
+2026-11-27 12:49:02 | riyad@ensa.ma | LISTER_RESERVATIONS | succès : 4 réservation(s)
+2026-11-27 12:49:02 | admin@ensa.ma | LISTER_RESERVATIONS | succès : 4 réservation(s)
+2026-11-27 12:49:02 | riyad@ensa.ma | LISTER_SALLES | succès : 6 salle(s)
+2026-11-27 12:49:02 | sara@ensa.ma | LISTER_RESERVATIONS | succès : 4 réservation(s)
+2026-11-27 12:49:02 | admin@ensa.ma | LISTER_SALLES | succès : 6 salle(s)
+2026-11-27 12:49:02 | riyad@ensa.ma | LISTER_RESERVATIONS | succès : 4 réservation(s)
+2026-11-27 12:49:02 | sara@ensa.ma | LISTER_SALLES | succès : 6 salle(s)
+2026-11-27 12:49:02 | admin@ensa.ma | LISTER_RESERVATIONS | succès : 4 réservation(s)
+2026-11-27 12:49:02 | riyad@ensa.ma | LISTER_SALLES | succès : 6 salle(s)
+2026-11-27 12:49:02 | sara@ensa.ma | LISTER_RESERVATIONS | succès : 4 réservation(s)
+2026-11-27 12:49:02 | admin@ensa.ma | LISTER_SALLES | succès : 6 salle(s)
+2026-11-27 12:49:02 | riyad@ensa.ma | LISTER_RESERVATIONS | succès : 4 réservation(s)
+2026-11-27 12:49:02 | sara@ensa.ma | LISTER_SALLES | succès : 6 salle(s)
+2026-11-27 12:49:02 | admin@ensa.ma | LISTER_RESERVATIONS | succès : 4 réservation(s)
+2026-11-27 12:49:02 | riyad@ensa.ma | LISTER_SALLES | succès : 6 salle(s)
+2026-11-27 12:49:02 | sara@ensa.ma | LISTER_RESERVATIONS | succès : 4 réservation(s)
+2026-11-27 12:49:02 | admin@ensa.ma | LISTER_SALLES | succès : 6 salle(s)
+2026-11-27 12:49:02 | riyad@ensa.ma | LISTER_RESERVATIONS | succès : 4 réservation(s)
+2026-11-27 12:49:02 | sara@ensa.ma | LISTER_SALLES | succès : 6 salle(s)
+2026-11-27 12:49:02 | admin@ensa.ma | LISTER_RESERVATIONS | succès : 4 réservation(s)
+2026-11-27 12:49:02 | riyad@ensa.ma | LISTER_SALLES | succès : 6 salle(s)
+2026-11-27 12:49:02 | sara@ensa.ma | LISTER_RESERVATIONS | succès : 4 réservation(s)
+2026-11-27 12:49:02 | admin@ensa.ma | LISTER_SALLES | succès : 6 salle(s)
+2026-11-27 12:49:02 | riyad@ensa.ma | LISTER_RESERVATIONS | succès : 4 réservation(s)
+2026-11-27 12:49:02 | sara@ensa.ma | LISTER_SALLES | succès : 6 salle(s)
+2026-11-27 12:49:02 | admin@ensa.ma | LISTER_RESERVATIONS | succès : 4 réservation(s)
+2026-11-27 12:49:02 | riyad@ensa.ma | LISTER_SALLES | succès : 6 salle(s)
+2026-11-27 12:49:02 | sara@ensa.ma | LISTER_RESERVATIONS | succès : 4 réservation(s)
+2026-11-27 12:49:02 | admin@ensa.ma | LISTER_SALLES | succès : 6 salle(s)
+2026-11-27 12:49:02 | riyad@ensa.ma | LISTER_RESERVATIONS | succès : 4 réservation(s)
+2026-11-27 12:49:02 | sara@ensa.ma | LISTER_SALLES | succès : 6 salle(s)
+2026-11-27 12:49:02 | admin@ensa.ma | LISTER_RESERVATIONS | succès : 4 réservation(s)
+2026-11-27 12:49:02 | riyad@ensa.ma | LISTER_SALLES | succès : 6 salle(s)
+2026-11-27 12:49:02 | admin@ensa.ma | LISTER_SALLES | succès : 6 salle(s)
+2026-11-27 12:49:02 | sara@ensa.ma | LISTER_RESERVATIONS | succès : 4 réservation(s)
+2026-11-27 12:49:02 | riyad@ensa.ma | LISTER_RESERVATIONS | succès : 4 réservation(s)
+2026-11-27 12:49:02 | sara@ensa.ma | LISTER_SALLES | succès : 6 salle(s)
+2026-11-27 12:49:02 | riyad@ensa.ma | LISTER_SALLES | succès : 6 salle(s)
+2026-11-27 12:49:02 | admin@ensa.ma | LISTER_RESERVATIONS | succès : 4 réservation(s)
+2026-11-27 12:49:02 | riyad@ensa.ma | LISTER_RESERVATIONS | succès : 4 réservation(s)
+2026-11-27 12:49:02 | sara@ensa.ma | LISTER_RESERVATIONS | succès : 4 réservation(s)
+2026-11-27 12:49:02 | admin@ensa.ma | LISTER_SALLES | succès : 6 salle(s)
+2026-11-27 12:49:02 | riyad@ensa.ma | LISTER_SALLES | succès : 6 salle(s)
+2026-11-27 12:49:02 | sara@ensa.ma | LISTER_SALLES | succès : 6 salle(s)
+2026-11-27 12:49:02 | admin@ensa.ma | LISTER_RESERVATIONS | succès : 4 réservation(s)
+2026-11-27 12:49:02 | riyad@ensa.ma | LISTER_RESERVATIONS | succès : 4 réservation(s)
+2026-11-27 12:49:02 | sara@ensa.ma | LISTER_RESERVATIONS | succès : 4 réservation(s)
+2026-11-27 12:49:02 | riyad@ensa.ma | DECONNEXION | succès
+2026-11-27 12:49:02 | admin@ensa.ma | LISTER_SALLES | succès : 6 salle(s)
+2026-11-27 12:49:02 | sara@ensa.ma | LISTER_SALLES | succès : 6 salle(s)
+2026-11-27 12:49:02 | admin@ensa.ma | LISTER_RESERVATIONS | succès : 4 réservation(s)
+2026-11-27 12:49:02 | admin@ensa.ma | DECONNEXION | succès
+2026-11-27 12:49:02 | sara@ensa.ma | LISTER_RESERVATIONS | succès : 4 réservation(s)
+2026-11-27 12:49:02 | sara@ensa.ma | DECONNEXION | succès
+2026-11-27 12:49:02 | admin@ensa.ma | AUTHENTIFIER | succès : Bienvenue Administrateur
+2026-11-27 12:49:02 | admin@ensa.ma | LISTER_SALLES | succès : 6 salle(s)
+2026-11-27 12:49:02 | admin@ensa.ma | DECONNEXION | succès
+2026-11-27 12:49:02 | riyad@ensa.ma | AUTHENTIFIER | succès : Bienvenue Riyad Elkihel
+2026-11-27 12:49:02 | sara@ensa.ma | AUTHENTIFIER | succès : Bienvenue Sara Bennani
+2026-11-27 12:49:02 | youssef@ensa.ma | AUTHENTIFIER | succès : Bienvenue Youssef Idrissi
+2026-11-27 12:49:02 | admin@ensa.ma | AUTHENTIFIER | succès : Bienvenue Administrateur
+2026-11-27 12:49:02 | riyad@ensa.ma | AJOUTER_RESERVATION | succès : Réservation ajoutée
+2026-11-27 12:49:02 | riyad@ensa.ma | DECONNEXION | succès
+2026-11-27 12:49:02 | youssef@ensa.ma | AJOUTER_RESERVATION | échec : Salle indisponible : elle est déjà réservée sur un horaire qui chevauche ce créneau
+2026-11-27 12:49:02 | youssef@ensa.ma | DECONNEXION | succès
+2026-11-27 12:49:02 | admin@ensa.ma | AJOUTER_RESERVATION | échec : Salle indisponible : elle est déjà réservée sur un horaire qui chevauche ce créneau
+2026-11-27 12:49:02 | admin@ensa.ma | DECONNEXION | succès
+2026-11-27 12:49:02 | sara@ensa.ma | AJOUTER_RESERVATION | échec : Salle indisponible : elle est déjà réservée sur un horaire qui chevauche ce créneau
+2026-11-27 12:49:02 | sara@ensa.ma | DECONNEXION | succès
+2026-11-27 12:49:02 | admin@ensa.ma | AUTHENTIFIER | succès : Bienvenue Administrateur
+2026-11-27 12:49:02 | admin@ensa.ma | SUPPRIMER_RESERVATION | succès : Réservation supprimée
+2026-11-27 12:49:02 | admin@ensa.ma | DECONNEXION | succès
+2026-11-27 12:49:02 | admin@ensa.ma | AUTHENTIFIER | succès : Bienvenue Administrateur
+2026-11-27 12:49:02 | admin@ensa.ma | LISTER_RESERVATIONS | succès : 4 réservation(s)
+2026-11-27 12:49:02 | admin@ensa.ma | DECONNEXION | succès
+2026-11-27 12:49:35 | serveur | DEMARRAGE | succès : port 5000
+2026-11-27 12:49:54 | riyad@ensa.ma | AUTHENTIFIER | succès : Bienvenue Riyad Elkihel
+2026-11-27 12:49:55 | riyad@ensa.ma | LISTER_SALLES | succès : 6 salle(s)
+2026-11-27 12:49:55 | riyad@ensa.ma | LISTER_RESERVATIONS | succès : 4 réservation(s)
+2026-11-27 12:50:28 | riyad@ensa.ma | DECONNEXION | succès
+2026-11-27 12:51:04 | riyad@ensa.ma | AUTHENTIFIER | succès : Bienvenue Riyad Elkihel
+2026-11-27 12:51:04 | riyad@ensa.ma | LISTER_SALLES | succès : 6 salle(s)
+2026-11-27 12:51:04 | riyad@ensa.ma | LISTER_RESERVATIONS | succès : 4 réservation(s)
+2026-11-27 12:52:41 | riyad@ensa.ma | DECONNEXION | succès
+2026-11-27 12:53:26 | riyad@ensa.ma | AUTHENTIFIER | succès : Bienvenue Riyad Elkihel
+2026-11-27 12:53:26 | riyad@ensa.ma | LISTER_SALLES | succès : 6 salle(s)
+2026-11-27 12:53:26 | riyad@ensa.ma | LISTER_RESERVATIONS | succès : 4 réservation(s)
+2026-11-27 12:54:05 | riyad@ensa.ma | AJOUTER_RESERVATION | échec : Salle indisponible : elle est déjà réservée sur un horaire qui chevauche ce créneau
+2026-11-27 12:54:07 | riyad@ensa.ma | LISTER_SALLES | succès : 6 salle(s)
+2026-11-27 12:54:07 | riyad@ensa.ma | LISTER_RESERVATIONS | succès : 4 réservation(s)
+2026-11-27 12:54:14 | riyad@ensa.ma | AJOUTER_RESERVATION | succès : Réservation ajoutée
+2026-11-27 12:54:15 | riyad@ensa.ma | LISTER_SALLES | succès : 6 salle(s)
+2026-11-27 12:54:15 | riyad@ensa.ma | LISTER_RESERVATIONS | succès : 5 réservation(s)
+2026-11-27 12:54:19 | riyad@ensa.ma | SAUVEGARDE_BINAIRE | succès : reservations.dat (5 réservations)
+2026-11-27 12:54:22 | riyad@ensa.ma | DECONNEXION | succès
+2026-11-27 12:57:13 | riyad@ensa.ma | AUTHENTIFIER | échec : Email ou mot de passe incorrect
+2026-11-27 12:57:13 | anonyme | DECONNEXION | succès
+2026-11-27 12:58:38 | riyad@ensa.ma | AUTHENTIFIER | succès : Bienvenue Riyad Elkihel
+2026-11-27 12:58:38 | riyad@ensa.ma | LISTER_SALLES | succès : 6 salle(s)
+2026-11-27 12:58:38 | riyad@ensa.ma | LISTER_RESERVATIONS | succès : 5 réservation(s)
+2026-11-27 12:59:03 | riyad@ensa.ma | DECONNEXION | succès
